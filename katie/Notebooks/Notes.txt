@@ -1,0 +1,19 @@
+PROJECT: A SPHERE BY ANY OTHER NAME
+MENTORS: <ADD> 
+DESCRIPTION:
+This is a documentation of sorts for Katie's Notebooks. 
+
+Audience: Katie. 
+
+Note: There probably will be 2 folders
+ POLISHED - will be nice "polished" notebooks
+ DRAFT - will be drafts--ie they could be a mess or crash your computer-- I am not responsible for any damages/distress
+
+Any questions/commments/concerns: katietvu@umich.edu
+
+
+BELOW ARE NOTES PURELY FOR ME--PLEASE DISREGARD
+<REMOVE AT THE END OF PROGRAM>
+TODOS:
+-POLISH EVERYTHING (make it make sense if you were to look back 5 years from now)
+-FORMALIZED THIS NOTES.TXT

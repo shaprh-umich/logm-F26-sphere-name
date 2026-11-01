@@ -20,3 +20,5 @@ enviroments are pretty expensive. I would say like maybe a few GB per enviroment
 
 
 If the notebook is not visualizing correct, make sure you are not on like a plain text output, sage environment.
+
+

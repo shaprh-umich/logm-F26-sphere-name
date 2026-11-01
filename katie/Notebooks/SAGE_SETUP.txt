@@ -1,0 +1,22 @@
+# GOD is the BEST.
+
+# Thanks to God, Jesus Christ, and Holy Spirit!!!!!!!!!
+
+
+
+I would estimate like 15 hours and at worst like 15 GB. (these are like worse case scenarios)
+https://doc.sagemath.org/html/en/tutorial/introduction.html#installation
+Windows Users:
+1. set up UBUNTU. https://eecs280staff.github.io/tutorials/setup_wsl.html 
+2. set up anaconda or conda mini. (search anaoconda set-up )
+3. Set up https://doc.sagemath.org/html/en/tutorial/introduction.html#installation
+4. open anaconda mini/anaconda on the terminal and create a enviroment (probably in tutorial)
+5. create a notebook and select SAGE as inviroonemtn
+
+Apple users: Umm...yeah talk to Sam. 
+
+TIP: do not make an einvroment called SAGE. 
+enviroments are pretty expensive. I would say like maybe a few GB per enviroment? 
+
+
+If the notebook is not visualizing correct, make sure you are not on like a plain text output, sage environment.

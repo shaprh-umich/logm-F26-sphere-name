@@ -1,0 +1,16 @@
+ A.<x,y> = AffineSpace(QQ, 2)
+ C = Curve(x^2 + y^2 -1)
+ p = C(0,1)
+ p
+ p.closed_point()
+ pl = _.place()
+ C.parametric_representation(pl)
+ sx, sy = _
+ sx = sx.polynomial(10); sx
+ sy = sy.polynomial(10); sy
+ s = var('s')
+ P1 = parametric_plot([sx, sy], (s, -1, 1), color='red')
+ P2 = C.plot((x, -1, 1), (y, 0, 2))  # half circle
+ P1 + P2
+
+ https://doc.sagemath.org/html/en/reference/plotting/sage/plot/line.html#module-sage.plot.line
